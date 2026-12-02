@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Flagstone is an industrial software and operations partner for manufacturing companies. They focus on identifying economic levers in production lines, providing data-driven insights and solutions to reduce costs and improve efficiency. Flagstone works with partners like Taplr and serves clients such as Clarebout Potatoes, Christeyns, and others, offering consulting, implementation, and ongoing support to optimize manufacturing operations.
+Flagstone provides industrial software solutions that help businesses manage operations, assets, and data across manufacturing and production environments. Their platform offers tools for real‑time monitoring, predictive maintenance, and workflow automation, enabling companies to improve efficiency, reduce downtime, and gain actionable insights. Flagstone serves a range of sectors including heavy industry, energy, and logistics, delivering scalable cloud‑based services and on‑premises integrations to support complex operational needs.
 
-**Areas:** Company · IndustrialSoftware · Manufacturing · Operations · DataAnalytics
+**Areas:** Company · Industrial · Software · Operations · Manufacturing
 
 ## Flagstone on APIs.io
 
 Everything profiled for Flagstone is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/flagstone/](https://apis.io/providers/flagstone/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Flagstone Developer Portal](https://apis.io/apis/flagstone/flagstone-developer-portal/) — Flagstone DEV Environment provides access to developer resources and documentation.
 
 ### Published properties
 
@@ -92,25 +96,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 6.7** — minimal · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 7.6** — minimal · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.2 |
+| Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 9.5 |
 | Access clarity | 8.5 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 3.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
